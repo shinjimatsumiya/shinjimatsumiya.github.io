@@ -1,0 +1,52 @@
+---
+title: "Teaching"
+---
+
+<!--
+担当授業の一覧 / List of courses taught.
+英語と日本語はページ上部のタブで切り替え（Quartoの panel-tabset）。
+Switch languages with the tabs at the top (Quarto panel-tabset).
+更新ルール：新しい大学・年度を上に。授業を足すときは English と 日本語 の両方を直す。
+Update rule: newest first; edit both the English and the 日本語 tab.
+〔要確認〕のついた日本語名は未確認。確認できたら印を消す。
+-->
+
+::: {.panel-tabset group="language"}
+
+## English
+
+### Josai University, Faculty of Economics (2026–present)
+
+- Econometrics I and II
+- Economic Statistics I and II
+- Sociology A and B
+- Quantitative Analysis with Spreadsheets
+- First-Year Seminar
+- Second-Year Seminar
+
+### Shinshu University (2023–2026)
+
+- Introduction to Sociology
+- University and Society
+- Foundations of Policy Science
+- Academic Literacy
+
+## 日本語
+
+### 城西大学 経済学部（2026年〜現在）
+
+- 計量経済学Ⅰ・Ⅱ
+- 経済統計学Ⅰ・Ⅱ
+- 社会学A・B
+- 表計算による数量分析〔要確認〕
+- フレッシュマンセミナー
+- 2年次ゼミ〔要確認〕
+
+### 信州大学（2023〜2026年）
+
+- 社会学入門〔要確認〕
+- 大学と社会〔要確認〕
+- 政策科学の基礎〔要確認〕
+- アカデミック・リテラシー〔要確認〕
+
+:::
