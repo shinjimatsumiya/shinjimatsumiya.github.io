@@ -4,49 +4,70 @@ title: "Teaching"
 
 <!--
 担当授業の一覧 / List of courses taught.
+科目名と期間は researchmap「担当経験のある科目(授業)」の日英表記に合わせた（2026-12-12確認）。
+Course titles and periods follow the Japanese and English entries on researchmap (checked 2026-12-12).
 英語と日本語はページ上部のタブで切り替え（Quartoの panel-tabset）。
 Switch languages with the tabs at the top (Quarto panel-tabset).
-更新ルール：新しい大学・年度を上に。授業を足すときは English と 日本語 の両方を直す。
-Update rule: newest first; edit both the English and the 日本語 tab.
-〔要確認〕のついた日本語名は未確認。確認できたら印を消す。
+更新ルール：開講済みの科目だけを載せ、新しいものを上に。English と 日本語 の両方を直す。
+Update rule: list only courses that have started, newest first; edit both the English and the 日本語 tab.
 -->
 
 ::: {.panel-tabset group="language"}
 
 ## English
 
-### Josai University, Faculty of Economics (2026–present)
+### Josai University
 
-- Econometrics I and II
-- Economic Statistics I and II
-- Sociology A and B
-- Quantitative Analysis with Spreadsheets
-- First-Year Seminar
-- Second-Year Seminar
+- Econometrics I/II (2026–present)
+- Economic Statistics I/II (2026–present)
+- Quantitative Policy Evaluation (2026–present)
+- Quantitative Analysis Using Spreadsheet Software (2026–present)
+- Sociology A/B (2026–present)
+- Freshman Seminar A/B (2026–present)
+- Sophomore Seminar A/B (2026–present)
+- Special Lecture IV (2026)
 
-### Shinshu University (2023–2026)
+### Shinshu University
 
-- Introduction to Sociology
-- University and Society
-- Foundations of Policy Science
-- Academic Literacy
+- Introduction to Policy Science (2024–2026)
+- The University and Society (2024–2026)
+- Find out more about Shinshu (co-taught; lead instructor) (2024–2026)
+- Sociology: The Relationship between Society and Individuals (2024–2025)
+- Academic Literacy (2024–2025)
+- Shinshu University Biography (co-taught; lead instructor) (2024–2025)
+- Find out more about Shinshu (co-taught; co-instructor) (2023–2024)
+
+### Other
+
+- The Period for Integrated Studies, Matsumoto Fukashi High School (2023–2025)
+- Sociology of Higher Education II (guest lecturer), Graduate School, the University of Tokyo (2022)
 
 ## 日本語
 
-### 城西大学 経済学部（2026年〜現在）
+### 城西大学
 
-- 計量経済学Ⅰ・Ⅱ
-- 経済統計学Ⅰ・Ⅱ
-- 社会学A・B
-- 表計算による数量分析〔要確認〕
-- フレッシュマンセミナー
-- 2年次ゼミ〔要確認〕
+- 計量経済学Ⅰ・Ⅱ（2026年〜）
+- 経済統計学Ⅰ・Ⅱ（2026年〜）
+- 定量的政策評価（2026年〜）
+- 表計算ソフトによる数量分析（2026年〜）
+- 社会学A・B（2026年〜）
+- フレッシュマンセミナーA・B（2026年〜）
+- ソフォモアセミナーA・B（2026年〜）
+- 特殊講義Ⅳ（2026年）
 
-### 信州大学（2023〜2026年）
+### 信州大学
 
-- 社会学入門〔要確認〕
-- 大学と社会〔要確認〕
-- 政策科学の基礎〔要確認〕
-- アカデミック・リテラシー〔要確認〕
+- 政策科学の基礎（2024〜2026年）
+- 大学と社会（2024〜2026年）
+- 信州学（分担：副担当）（2024〜2026年）
+- 社会学入門：社会とのかかわり方（2024〜2025年）
+- 学術リテラシー（2024〜2025年）
+- 信州大学バイオグラフィー（分担：主担当）（2024〜2025年）
+- 信州を知ろう（分担：副担当）（2023〜2024年）
+
+### その他
+
+- 総合的な探究の時間，松本深志高等学校（2023〜2025年）
+- 高等教育の社会学Ⅱ（ゲスト講師），東京大学大学院（2022年）
 
 :::
