@@ -56,3 +56,7 @@ h2 {
 
 .pub { margin-bottom: 0.9rem; }
 .tag { font-size: 0.8rem; color: #666; }
+
+/* ブログ一覧：記事がまだないときに「準備中」の一文を出す
+   Blog listings: show the "coming soon" line while a list has no posts */
+.quarto-listing .list:not(:has(*)) + .listing-no-matching { display: block !important; color: #666; }
