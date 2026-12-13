@@ -1,0 +1,26 @@
+---
+title: "Blog"
+listing:
+  id: posts-en
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  fields: [date, title, description]
+language:
+  listing-page-no-matches: "Posts are coming soon."
+---
+
+<!--
+ブログ記事の一覧（英語版） / List of blog posts (English versions).
+記事は posts/記事名/index.qmd（英語）と posts/記事名/ja.qmd（日本語）に置く。
+Each post lives in posts/<slug>/: index.qmd (English) and ja.qmd (Japanese).
+日本語版の一覧は ja.qmd の「ブログ」節に出る。
+The Japanese versions are listed in the ブログ section of ja.qmd.
+書きかけの記事は冒頭に draft: true と書くと、公開サイトにも一覧にも出ない。
+Posts with draft: true in their front matter are left out of the site and the listings.
+-->
+
+Short essays on statistics, causal inference, and higher education, written for a general audience. Each post is also available in Japanese.

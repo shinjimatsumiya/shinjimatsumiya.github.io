@@ -1,0 +1,18 @@
+---
+title: "Learning Statistics from the M-1 Grand Prix"
+description: "TODO: one-sentence summary shown in the Blog list."
+author: "Shinji Matsumiya"
+date: 2026-12-14
+draft: true
+---
+
+<!--
+英語版のひな形。書き終えたら draft: true の行を消す（日本語版 ja.qmd も同じ）。
+English template. Delete the draft: true line when the post is ready (same for ja.qmd).
+date は公開する日に直す。description は一覧に出る一文。
+Set date to the publication day. The description is the one line shown in the list.
+-->
+
+[日本語で読む](ja.qmd)
+
+TODO: Write the post here. Headings start with `##`.

@@ -16,6 +16,8 @@ website:
         text: Publications
       - href: teaching.qmd
         text: Teaching
+      - href: blog.qmd
+        text: Blog
       - href: files/Matsumiya_CV.pdf
         text: CV
     right:

@@ -1,0 +1,18 @@
+---
+title: "M-1グランプリで学ぶ統計学"
+description: "TODO: 一覧に出る一文の要約"
+author: "松宮 慎治"
+date: 2026-12-14
+date-format: "YYYY年M月D日"
+lang: ja
+draft: true
+---
+
+<!--
+日本語版のひな形。書き終えたら draft: true の行を消す。
+Japanese template. Delete the draft: true line when the post is ready.
+-->
+
+[Read in English](index.qmd)
+
+TODO: ここに本文を書く。見出しは `##` から。
