@@ -1,5 +1,243 @@
 [
   {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Econometrics I/II (2026–present)\nEconomic Statistics I/II (2026–present)\nQuantitative Policy Evaluation (2026–present)\nQuantitative Analysis Using Spreadsheet Software (2026–present)\nSociology A/B (2026–present)\nFreshman Seminar A/B (2026–present)\nSophomore Seminar A/B (2026–present)\nSpecial Lecture IV (2026)"
+  },
+  {
+    "objectID": "teaching.html#josai-university",
+    "href": "teaching.html#josai-university",
+    "title": "Teaching",
+    "section": "",
+    "text": "Econometrics I/II (2026–present)\nEconomic Statistics I/II (2026–present)\nQuantitative Policy Evaluation (2026–present)\nQuantitative Analysis Using Spreadsheet Software (2026–present)\nSociology A/B (2026–present)\nFreshman Seminar A/B (2026–present)\nSophomore Seminar A/B (2026–present)\nSpecial Lecture IV (2026)"
+  },
+  {
+    "objectID": "teaching.html#shinshu-university",
+    "href": "teaching.html#shinshu-university",
+    "title": "Teaching",
+    "section": "Shinshu University",
+    "text": "Shinshu University\n\nIntroduction to Policy Science (2024–2026)\nThe University and Society (2024–2026)\nFind out more about Shinshu (co-taught; co-instructor) (2024–2026)\nSociology: The Relationship between Society and Individuals (2024–2025)\nAcademic Literacy (2024–2025)\nShinshu University Biography (co-taught; lead instructor) (2024–2025)\nFind out more about Shinshu (co-taught; co-instructor) (2023–2024)"
+  },
+  {
+    "objectID": "teaching.html#other",
+    "href": "teaching.html#other",
+    "title": "Teaching",
+    "section": "Other",
+    "text": "Other\n\nThe Period for Integrated Studies, Matsumoto Fukashi High School (2023–2025)\nSociology of Higher Education II (guest lecturer), Graduate School, the University of Tokyo (2022)"
+  },
+  {
+    "objectID": "posts/m1-statistics/ja.html",
+    "href": "posts/m1-statistics/ja.html",
+    "title": "トップバッターは不利なのか？M-1グランプリで学ぶ統計学",
+    "section": "",
+    "text": "Read in English\nM-1グランプリの決勝では，しばしばトップバッターは不利だといわれる1．2017〜2025年の決勝9大会・90組の点数でこの俗説（？）を検証した．結論を先取りすれば，必ずしも不利とはいえない．"
+  },
+  {
+    "objectID": "posts/m1-statistics/ja.html#漫才とは",
+    "href": "posts/m1-statistics/ja.html#漫才とは",
+    "title": "トップバッターは不利なのか？M-1グランプリで学ぶ統計学",
+    "section": "漫才とは",
+    "text": "漫才とは\n漫才（MANZAI）は2人組の掛け合いの話芸で2，おかしなことを言う「ボケ」と，それを正す「ツッコミ」に役割が分かれる3．\n漫才を欧米のコメディにたとえるなら，〈2人組で演じるスタンダップ・コメディ〉とたとえられるかもしれない．近いものとして，アメリカのアボット＆コステロによる「Who’s on First?」のような，コンビの掛け合いを想像してもらえるとわかりやすい．ボケとツッコミは，英語でいうFunny manとStraight manにおおむね対応する．ただし，1人で観客に語りかけるスタンダップ・コメディとは異なり，漫才では2人の会話自体が笑いを生む．ツッコミはボケの奇妙な発言をすかさず訂正し，ときには相手の頭を軽くはたく4．その意味でツッコミは，Straight manに比べてより能動的な役割を果たしているといえる．舞台の中心には1本のマイク（「センターマイク」と呼ばれる）が立てられ，2人はその前に並んで立ったまま，小道具をほとんど使わずに話術だけで勝負する．"
+  },
+  {
+    "objectID": "posts/m1-statistics/ja.html#m-1グランプリとは",
+    "href": "posts/m1-statistics/ja.html#m-1グランプリとは",
+    "title": "トップバッターは不利なのか？M-1グランプリで学ぶ統計学",
+    "section": "M-1グランプリとは",
+    "text": "M-1グランプリとは\nM-1グランプリ（以下，たんに「M-1」という．）は21世紀の日本でもっとも注目されてきた漫才のコンテスト5である．漫才の源流は，庶民の生活に根ざした笑芸にあったが，M-1はスポーツ競技を模したさまざまなしかけを施すことで漫才の復権をねらった結果，合理性とエンターテインメント性を両立させる（と人びとが感じうる）「競技漫才」が制度化された（塙 2026）といわれている．結成15年以内なら誰でも出場でき，2026年は12,663組がエントリーした．予選を勝ち抜いた10組が12月に生放送される決勝に進み，審査員（現在は9人）が1人100点満点で採点する．上位3組は2本目のネタを披露し，審査員の投票で優勝が決まるシステムである．決勝では，1組あたり4分程度のネタが披露される．\nM-1の決勝に進むことは，日本のお笑い芸人にとって大きなステータスである．優勝賞金は1,000万円で，2026年12月時点のレート（1ドル＝約161円）では約6.2万ドルにあたる．多くの場合これを2人で山分けするため，日本の会社員の平均年収+αを一夜にして手に入れることができる．だがいっそう重要なのは，優勝後にテレビなどの各種メディアへの出演が一気に増えることのほうで，この結果として賞金をはるかに上回る収入につながるらしい6．"
+  },
+  {
+    "objectID": "posts/m1-statistics/ja.html#くじ引きによる出番順の決定システムがもたらす自然実験",
+    "href": "posts/m1-statistics/ja.html#くじ引きによる出番順の決定システムがもたらす自然実験",
+    "title": "トップバッターは不利なのか？M-1グランプリで学ぶ統計学",
+    "section": "くじ引きによる出番順の決定システムがもたらす自然実験",
+    "text": "くじ引きによる出番順の決定システムがもたらす自然実験\n2016年までは，準決勝から勝ち上がった組の出番は決勝進出者の発表時にくじで決まっていたが，敗者復活組7の出番は最後に固定されていた．2017年以降は，敗者復活組も含めたすべての組の出番が，放送中にその年話題となったゲストのアスリート関係者8が引く「笑神籤（えみくじ）」で決まるようになった．\nこれは統計学，とくに因果推論の観点からきわめて重要な変更であった．というのも，もし出番がくじ以外で決まる場合，出番と芸人の属性が結びつきうるからである．たとえば，敗者復活組は当日に勝ち上がったので，なんらかの観察困難な「勢い」的な何かがある組だと仮定する．このとき，その組がつねに最後に出るなら，最後の出番の点数には出番の効果と敗者復活組である（「勢い」的な何かをそなえている）ことの効果が混ざってしまう．ところが，くじ引きであれば，そのくじにインチキが仕込まれていないかぎり，所属事務所や勢い，実力といった観察が難しいものもふくめた芸人のさまざまな属性は，（決勝に進出したコンビという層内において）平均的にはどの出番にも偏りなく割り振られることになる．それゆえ，出番ごとの平均点の差は，出番の効果を偏りなく推定したものとみなすことができるようになるのである．これは医療における臨床試験で薬を飲む人と飲まない人をくじで分けるのと同じ考え方であり，ランダマイズという．ただし，1回1回のくじでは偶然の偏りも生じうる（この点はのちに検討する）．\n2016年までのしくみでも，出番の効果を（技術的に工夫の余地はあるものの）解釈できないわけではないと思うが，考えるのがめんどくさいやや難しい．このためこの記事では，すべての組が当日のくじで出番を決める2017年以降を対象とした．\nこのように，現実がたまたま実験に近い条件をつくっている状況を自然実験といい，もしみつけると，一部の人はとてもうれしいきもちになることが知られている9．"
+  },
+  {
+    "objectID": "posts/m1-statistics/ja.html#トップバッターとほかのコンビの点数比較",
+    "href": "posts/m1-statistics/ja.html#トップバッターとほかのコンビの点数比較",
+    "title": "トップバッターは不利なのか？M-1グランプリで学ぶ統計学",
+    "section": "トップバッターとほかのコンビの点数比較",
+    "text": "トップバッターとほかのコンビの点数比較\n以下では，決勝のうちファーストラウンドの点数を使う．最終決戦の出番はくじではなく，ファーストラウンドの上位の組から好きな順番を選んだためである10．審査員の人数は年によって異なる（7人または9人）なので，1人あたりの平均点にそろえ，同じ年のほかの9組との差で比べた11（図 1）．\n\n\n\n\n\n\n\n図 1: 出番ごとの点数の差の推定値と95%信頼区間（2017〜2025年）．縦軸は，その出番のコンビと同じ年のほかの9組との差（審査員1人あたり，9大会の平均）である．点は推定値，縦線はくじの考え方で求めた95%信頼区間を表す．おもな検証対象はトップバッターである出番1で，ほかの出番は参考として示した．\n\n\n\n図 1 のとおり，トップバッターの点数は，ほかの9組より審査員1人あたり1.19点低かった．ただし，95%信頼区間12は−2.70〜+0.30点で，0をまたいでいる．この区間に入る値は，いずれも今回のデータとそれほど矛盾しない差の大きさだと考えられる．つまり，データからみると，差がない可能性とも，2点以上不利である可能性ともいえそうである．また，これは9大会でたまたま観測された差かもしれない．"
+  },
+  {
+    "objectID": "posts/m1-statistics/ja.html#これはたまたま観測された差なのか",
+    "href": "posts/m1-statistics/ja.html#これはたまたま観測された差なのか",
+    "title": "トップバッターは不利なのか？M-1グランプリで学ぶ統計学",
+    "section": "これはたまたま観測された差なのか？",
+    "text": "これはたまたま観測された差なのか？\n出番が点数とまったく関係ないなら，トップバッターになるのは10組のうち誰でもよかったことになる．そこで，実際の点数はそのままにして，各年の10組から1組をくじで選び直し，ほかの9組との差を9大会分平均する（この手法を並べ替え検定という）．これを1万回くり返すシミュレーションを行うと，差の大きさが観測値であった1.19点以上（有利不利のどちらでも）になったのは約13%だった（図 2）．この割合をp値という．p値は，「出番は点数に影響しない」というモデルと，実際のデータとの相性の良さをはかる尺度とみなせる．値が小さいほど相性が悪く，そのモデルを疑う理由が強くなる13．今回の約13%は，このモデルとデータの相性がとくに悪いとはいえない水準である．すなわち，出番が点数とまったく関係ないとしても，9大会のうちにトップバッターが平均1.19点ほど低くなることは，そう珍しくないということだ．別の言い方をするとこれは，公平なコインを投げて3回続けて表が出る程度の意外さにあたる．\nところで，出番が点数に影響するかどうかをシミュレーションするときに，実際の点数をそのまま使うのはおかしいと感じるかもしれない．しかしこれは，出番は点数に影響しないと仮定したらどうなるかをたしかめる，いわば背理法のような手続きである14．影響がないなら，どの組が何番で出ても点数は変わらないので，実際の点数はそのままにして，くじだけを引き直せばよいと考えられるというわけだ．\n\n\n\n\n\n\n\n図 2: くじを1万回引き直したときのトップバッターとほかの9組との差の分布．各年の10組から1組をくじで選び，ほかの9組との差を9大会分平均した値である．青は実際の観測値（−1.19点）と同じかそれ以上に0から離れた部分（両側）で，全体の12.6%にあたる．\n\n\n\n出番に効果がないと仮定したとき，5%未満でしか起こらない結果であれば，その仮定を疑うのが一般的な目安となる（この閾値に根拠はない．たんなる慣習である）．シミュレーションの結果はこの基準に届いていない．つまり，少なくともこの9大会分のデータでは，トップバッターとほかのコンビの点数に差があるとはいえず，したがってトップバッターが不利だとはいえない．"
+  },
+  {
+    "objectID": "posts/m1-statistics/ja.html#関連する研究",
+    "href": "posts/m1-statistics/ja.html#関連する研究",
+    "title": "トップバッターは不利なのか？M-1グランプリで学ぶ統計学",
+    "section": "関連する研究",
+    "text": "関連する研究\n出番順の影響は，ほかのコンテストでも検証されてきた．音楽コンクールやスポーツ，オーディション番組などでは，出番が早いほど評価が低いという結果が多く報告されている．たとえば歌のコンテストでは，ロシア語圏の若手歌手のコンテスト（New Wave）であとの出番ほど審査員の評価が高く，ユーロビジョンでも弱いながら同じ傾向がみられた（Antipov and Pokryshevskaya 2017）．日本でも全日本吹奏楽コンクール（松山 2021）15やピティナ・ピアノコンペティション（浅川ほか 2026）で，出番が早いほど評価が低い（後ろであるほど有利）という結果が示されている．いっぽう，かつての日本のお笑いコンテスト「爆笑オンエアバトル」「オンバトプラス」（NHKで1999〜2014年に放送されていた番組．くじで決めた順に10組がネタを披露し，一般から選ばれた100人の審査員がおもしろいと思った組に投票して，得票の多い上位5組のネタだけが放送された）の15年分のデータを分析した研究では，条件によってはむしろトップバッターが有利になることが示されている（Arai and Okazawa 2025）．これによれば，審査員はその日の基準が定まらない序盤ほど，ふだん選びがちな評価をつけやすいという．具体的には，10組中5組が勝ち残るこの番組では，無難な評価がすなわち投票する行為にあたるため，結果として1番手に有利に働いたのではないかと解釈されている（Arai and Okazawa 2025: 1–2, 9–10, 14-5）．このようにひとくちに出番順といっても，その効果は，どういう条件のもとで出番順が運用されているかという，コンテストのシステムに依存するといえそうだ．出番順にかんする先行研究の整理については同論文を参照してほしい．ちなみにM-1の過去9大会では，出番順と点数のあいだにも関連があるとはいえなさそうである（順位相関の並べ替え検定，p = 0.24）16．\nそういう視点であらためて考えると，M-1には次のような特徴があることに気づく．フィギュアスケートや体操などの採点競技と同じく，審査員の点数は1組ごとにその場で公開され，あとから修正できない．そのうえ，誰がどの組に何点をつけたかが名前つきで放送される．この特徴の肝は，トップバッターにつけた点数が，その日の採点の基準として国中に生放送されてしまうことにある．ゆえに審査員は，あとに出てくるコンビのために点数の余地を残そうとして，序盤ほど控えめな点をつけたくなる気が（直観的には）するのだが，以上の検証をふまえると，必ずしもそうはなっていないようである．"
+  },
+  {
+    "objectID": "posts/m1-statistics/ja.html#まとめ",
+    "href": "posts/m1-statistics/ja.html#まとめ",
+    "title": "トップバッターは不利なのか？M-1グランプリで学ぶ統計学",
+    "section": "まとめ",
+    "text": "まとめ\n過去9大会のデータからは，トップバッターとほかのコンビの点数に差があるとはいえない．ただし，信頼区間は広く，小さな差があっても見逃している可能性もある．採点方法の差異を統制したうえで分析対象の大会数を増やしたり，審査員ごとの採点の動きをあわせてみたりすれば，出番順の影響をより仔細に検討できるだろう．"
+  },
+  {
+    "objectID": "posts/m1-statistics/ja.html#データについて",
+    "href": "posts/m1-statistics/ja.html#データについて",
+    "title": "トップバッターは不利なのか？M-1グランプリで学ぶ統計学",
+    "section": "データについて",
+    "text": "データについて\n\n対象は2017〜2025年の決勝ファーストラウンド90組である．各組の合計点が審査員の点数の和と一致することを確認した．\n出典は，2017〜2024年が日本語版Wikipediaの各大会の記事，2025年がお笑いナタリーとM-1グランプリ公式サイトである．\n並べ替え検定は，各年の中で出番を1万回並べ替えた両側検定である（p = 0.126）．信頼区間は，効果の大きさを仮定して並べ替え検定を繰り返す方法で求めた（推定値−1.19点，95%信頼区間−2.70〜+0.30点）．\nもちいたデータとRのスクリプトはGitHubで公開している．"
+  },
+  {
+    "objectID": "posts/m1-statistics/ja.html#文献",
+    "href": "posts/m1-statistics/ja.html#文献",
+    "title": "トップバッターは不利なのか？M-1グランプリで学ぶ統計学",
+    "section": "文献",
+    "text": "文献\nAntipov, Evgeny A. and Elena B. Pokryshevskaya, 2017, “Order Effects in the Results of Song Contests: Evidence from the Eurovision and the New Wave,” Judgment and Decision Making, 12(4): 415–9. https://doi.org/10.1017/S1930297500006288\nArai, Real and Ryosuke Okazawa, 2025, “Is It Advantageous to Be First? Evidence from a TV Comedy Program,” Journal of Economic Behavior & Organization, 234: 107009. https://doi.org/10.1016/j.jebo.2025.107009\n浅川慎介・中室牧子・山口慎太郎，2026，「順序は評価を歪めるのか――大規模ピアノコンクールの観察データとフィールド実験からのエビデンス」RIETI Discussion Paper Series 26-J-010．https://www.rieti.go.jp/jp/publications/dp/26j010.pdf\n塙幸枝，2026，「審査されているのは誰か――『M-1』の競技化がもたらしたもの」『お笑いの社会史』早川書房，170–217．https://www.hayakawa-online.co.jp/shop/g/g0000240064/\nHernán, Miguel A. and James M. Robins, [2020] 2026, Causal Inference: What If, Boca Raton: Chapman & Hall/CRC. https://miguelhernan.org/whatifbook\n松山博幸，2021，「審査のゆがみ――全日本吹奏楽コンクールを例に」『応用経済学研究』14: 45–68．https://doi.org/10.60258/jaae.14.0_45\nRafi, Zad and Sander Greenland, 2020, “Semantic and Cognitive Tools to Aid Statistical Science: Replace Confidence and Significance by Compatibility and Surprise,” BMC Medical Research Methodology, 20: 244. https://doi.org/10.1186/s12874-020-01105-9\n宋財泫，「R for Political Science（第10回講義資料 分析結果の報告）」，（2026年12月17日取得，https://www.jaysong.net/r4ps/materials/macro/reporting.html）．\nWasserstein, Ronald L. and Nicole A. Lazar, 2016, “The ASA Statement on p-Values: Context, Process, and Purpose,” The American Statistician, 70(2): 129–33. https://doi.org/10.1080/00031305.2016.1154108\n\nこの記事は，統計学の考え方を身近な題材で紹介するための，あくまで遊び（個人的な息抜き）である．筆者は統計学の専門家ではなく（1ユーザにすぎない），ましてやお笑いやM-1の専門家でもないので，データや分析はもちろん，大会のしくみをはじめとする各種ドメイン知識に細かい間違いがあるかもしれない．ここにきて告白するが，そもそも番組自体を長いあいだみておらず，今年もみる予定はない（仕事があるためみられない）．そのあたりは大目に見ていただきつつ，気づいた点があれば教えてもらえるとありがたい．"
+  },
+  {
+    "objectID": "posts/m1-statistics/ja.html#footnotes",
+    "href": "posts/m1-statistics/ja.html#footnotes",
+    "title": "トップバッターは不利なのか？M-1グランプリで学ぶ統計学",
+    "section": "脚注",
+    "text": "脚注\n\n\n日本のお笑い芸人のあいだでは，ウケが悪い日を「客が重い」「客席が温まっていない」などと表現することがある．トップバッターが不利だといわれる理由のひとつもこれであろう．いっぽうでそのような発言をしてしまうと「ウケなかったのを客のせいにするな」という批判を受けることもある．このように，客席の反応をどう受け止めるかは芸人のあいだでも意見が分かれるようである．↩︎\n厳密にいえばM-1の出場資格は「2人以上」なので，3人組（トリオ）などでも出場できる（実際にトリオが決勝に進出したこともある）．↩︎\nただし近年の漫才では，ネタの途中でボケとツッコミが入れ替わったり，2人ともボケ続けたりするなど，役割がはっきり分かれていないかたちも少なくない．↩︎\nツッコミによる伝統的かつ代表的な行為だが，暴力的にみえるという，おもにリスク管理ないしコンプライアンスの面から，近年ではあまり行われなくなったと思われる．↩︎\nこの種のコンテストは日本のお笑いでは「賞レース」などとよばれ，M-1はその最高峰とみなされている．↩︎\n実は優勝しなくても，決勝に進むだけで十分なステータスになることもわかっている．それどころかむしろ，決勝に残れるかどうかが大きな分かれ道だとすらいわれている．たとえば，2019年に決勝に初めて進出した，わたしと同世代のお笑いコンビであるニューヨークの嶋佐和也は，決勝進出前の仕事を次のように振り返っている．「今もそうだと思うけど，賞レース決勝に行かないことにはっていう感じだったね．（中略）深夜のフジテレビのネタ番組（中略）結構ちょいちょい出させてもらったりした，劇場のトップやらせてもらったりとか．でもやっぱり抜けないんだよね．やっぱもう一個．それこそゴールデン帯のテレビとかには絶対呼ばれないんだよね．だからもうM-1しかないなと思ってた．」（2026年12月11日公開のYouTube動画より）．その意味では，検証する意義があるのは決勝での順位よりも，準決勝のラインを閾値とし，そこを越えられるかどうかが何によって決まるかを検討することかもしれない．ただし準決勝のデータはおそらく公開されていない（あるかもしれないが今のところ探していない）ため，この記事ではあつかえない．↩︎\n決勝の10組のうち9組は準決勝の結果で選ばれる．残る1組は，決勝当日に準決勝で敗退した組どうしで行われる敗者復活戦を勝ち上がった組であり，これを敗者復活組という．↩︎\nこの役割は番組内で「プレゼンター」と呼ばれる．アスリート関係者が選ばれる理由は，このくじがまさに勝敗を左右するかもしれない重要な要素としてあつかわれているからにほかならない．強いプレッシャーの中で生きてきた人びとに命運を託すというわけだ．日本ではこうした行動様式を伝統的に「神頼み」，あるいは中国の故事成語にならって「人事を尽くして天命を待つ」などと表現する．なお，2026年のプレゼンターは，スピードスケート女子の五輪金メダリストで国民栄誉賞を受賞した高木美帆，体操男子のエースで2021年東京五輪金メダリストの橋本大輝，サッカー日本代表監督の森保一である．↩︎\n観察データで因果推論をやりたい社会科学系の研究者は，こうした自然実験的な状況がどこかで生じていないか，常に探している．↩︎\n多くの年は，ファーストラウンドの3位，2位，1位の順にネタを披露しているが，2025年には1位のコンビが2番手を選んだ（日本語版Wikipedia「M-1グランプリ」）．いずれにせよ，最終決戦の出番は1本目の評価と，それにもとづく各組の戦略によって決まるため，出番の影響とそれ以外の影響を区別できない．↩︎\n審査員は組どうしを比べながら採点する．統計学ではこれを干渉などとよぶ．かつその比べ方は時間的な前後関係に埋め込まれてしまうため，前の組の出来や点数が後の組の採点に影響する可能性が高い．このため，この記事で推定した出番の効果は，トップバッターになると点数が何点下がるかという絶対的なものではなく，同じ大会のほかの組と比べてどうかという相対的なものであることに留意されたい．なお，統計的因果推論では，因果効果を推定するためにいくつかの仮定を置く．疫学（Hernán and Robins [2020] 2026など）では，干渉がないことを前提としたうえで，一致性（処置の中身がはっきり定まっていること）・交換可能性・正値性の3つとして整理することが多い．経済学などでは，SUTVA（干渉がないことと，処置の中身が一意に定まっていることをあわせたもの），無視可能性，overlapといった用語でほぼ同じ内容を整理する．M-1にあてはめると，交換可能性（無視可能性）は笑神籤によって満たされ，正値性（overlap）もどの組もどの出番を引きうるので満たされる．出番という処置の中身もはっきりしているので，一致性（SUTVAのうち処置の中身にかんする部分）にも大きな問題はない．いっぽうで，ある組が1番を引けばほかの組は1番になれず，審査員も組どうしを比べて採点するため，干渉がないという前提（SUTVAのうち干渉にかんする部分）は満たされない．↩︎\n95%信頼区間は，データから求めた推定値に，偶然によるぶれを考慮して幅をもたせた範囲のことである．同じ手順をくり返して区間をつくると，そのうち95%の区間が本当の値を含むという意味で「95%」とよぶ．今回の区間に本当の値が95%の確率で入っている，という意味ではない点に注意してほしい．なお，ここでの推論は目標母集団を想定したものではない．この記事での「偶然」はサンプルのとり方ではなく笑神籤によるもので，「本当の値」も2017〜2025年の決勝に出た90組についての出番の効果である．この記事では，後述する並べ替え検定の考え方を使い，トップバッターの点数が一律にその大きさだけずれていると仮定してもデータとの相性が悪くない（両側のp値が5%以上となる）値の範囲として求めた．↩︎\np値は「有意差あり／なし」の判定に使われることが多いが，その境目の5%は，どのくらい珍しければ疑うことにするかという慣習にもとづく，いわば勝手な線引きにすぎない．また，p値が5%を上回ったからといって効果がないことが示されたわけではなく（この記事で「差があるとはいえない」という言い方にとどめているのはこのためである），p値自体も効果の大きさを表さない．ここでは，p値をモデルとデータの相性の尺度としてあつかう考え方にならった（Wasserstein and Lazar 2016; Rafi and Greenland 2020）．↩︎\n似ているのは，たしかめたいことと逆のことをあえて仮定し，そこから導かれる結果が現実と食い違うかを見るという，あくまで議論の進め方だけだといえそうである．（日本の）高校数学で学習する背理法では，仮定から矛盾が導かれれば仮定は確実に誤りだと考える．これに対して検定では，仮定のもとでも珍しい結果はたまに起こるので，珍しい結果が出ても仮定を疑うことまでしかできない．こうした考え方を確率的背理法とよぶこともある．↩︎\nこの論文は，Twitter（現X）で麦山亮太さんに教えてもらった．↩︎\nM-1グランプリのデータは，出番順と点数の関係を例にした回帰分析の教材にも使われている（Jaehyun Songさん（関西大学）の講義資料「R for Political Science」）．関西大学は日本の大阪府にある大規模私立大学である．OWARAIが大阪に深く根付く文化のひとつであることをあらためて実感する．筆者の勤務先である埼玉県の城西大学でこのようなデータを使って演習を行ったとして，どの程度学生への訴求力があるのか自信がない．なおこの資料は，Twitter（現X）で五十嵐彰さんに教えてもらった．↩︎"
+  },
+  {
+    "objectID": "ja.html",
+    "href": "ja.html",
+    "title": "松宮 慎治",
+    "section": "",
+    "text": "専門は高等教育論．人口減少下の日本の私立大学（財政・経営・補助金・組織行動）や教育をめぐる不平等を，とくに統計的因果推論をもちいて研究しています．\n大阪教育大学教育学部教養学科卒業（2008年）．神戸学院大学で事務職員として15年勤務したのち，信州大学高等教育研究センター講師を経て現職．並行して，広島大学大学院教育学研究科博士課程後期修了（2024年）．博士（教育学）．広島大学高等教育研究開発センター客員研究員．専門社会調査士．"
+  },
+  {
+    "objectID": "ja.html#ブログ",
+    "href": "ja.html#ブログ",
+    "title": "松宮 慎治",
+    "section": "ブログ",
+    "text": "ブログ\n\n\n\n\n\n\nトップバッターは不利なのか？M-1グランプリで学ぶ統計学\n\n\n\nM-1グランプリ決勝のトップバッターは点数が低いのか．2017〜2025年の9大会の点数で並べ替え検定をした．\n\n\n\n\n\n\n2026年12月17日\n\n\n\n\n\n記事は準備中です。\n\nEnglish page"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Short essays on statistics, causal inference, and higher education, written for a general audience. Each post is also available in Japanese.\n\n\n\n\n\n\n\n\n\nIs Going First a Disadvantage? Learning Statistics from the M-1 Grand Prix\n\n\n\nDoes the first act in the M-1 Grand Prix final score lower? A permutation test on nine finals, 2017–2025.\n\n\n\n\n\n\nDec 17, 2026\n\n\n\n\n\nPosts are coming soon."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Shinji Matsumiya",
+    "section": "",
+    "text": "I am a sociologist of education working at the intersection of higher education policy and quantitative causal inference. My research asks how Japan’s private-led higher education system responds to demographic decline, whether public subsidies and regulations achieve what they promise, and how these institutional changes shape educational inequality.\nBefore entering academia, I worked for fifteen years as an administrator at a private university, in student support and academic affairs. That experience shapes my questions about institutional finance, enrollment, and policy steering. I build original institution-level panel datasets and link them with social survey microdata, and I analyze them with methods for time-varying treatments and confounding: marginal structural models (IPTW/IPCW), g-methods, multilevel models, and age–period–cohort analysis."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Shinji Matsumiya",
+    "section": "Research interests",
+    "text": "Research interests\n\nPrivate higher education and contraction under demographic decline\nPublic subsidies, enrollment control, and institutional behavior\nEducational stratification and returns to college selectivity\nCausal inference with time-varying confounding"
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Shinji Matsumiya",
+    "section": "Selected work",
+    "text": "Selected work\n\nAkiyoshi Yonezawa, Yizhou Fan, Ran Nakao, Masataka Murasawa, and Shinji Matsumiya. 2022. “Policy Debates and the Reality of the Research Productivity of National Universities in Japan.” In The Performance of Asian Higher Education: Understanding Productivity Across Institutions and Systems, edited by Gwilym Croucher, Chuanyi Wang, and Jiale Yang, 100–113. London: Routledge.\nShinji Matsumiya. 2026. “Exploring the Factors Determining Under-Enrollment in Private Universities: A Multi-Level Model of Region, University, and Time” (in Japanese). The Japanese Journal of Educational Research 93(1): 14–25.\nShinji Matsumiya, Ran Nakao, and Yizhou Fan. 2023. “Decentralization Trend Caused by the Policy of Tightening Private Universities’ Capacity Management: A Reexamination Using Time-Series Data on Enrollment Rates” (in Japanese). The Journal of Educational Sociology 112: 169–190.\n\nAll publications →"
+  },
+  {
+    "objectID": "index.html#current-projects",
+    "href": "index.html#current-projects",
+    "title": "Shinji Matsumiya",
+    "section": "Current projects",
+    "text": "Current projects\n\nAfter Universal Access: Contraction Without Exit in Japan’s Private Higher Education\nHuman Capital or Signaling? A comparative test of the college wage premium using survey data and university selectivity\nRethinking the causal relationship between under-enrollment and bankruptcy of private universities (JSPS KAKENHI 24K16629, PI, 2024–2027)"
+  },
+  {
+    "objectID": "index.html#background",
+    "href": "index.html#background",
+    "title": "Shinji Matsumiya",
+    "section": "Background",
+    "text": "Background\n\n2026–present: Assistant Professor, Faculty of Economics and Graduate School of Economics, Josai University\n2025–2027: Visiting Researcher, Research Institute for Higher Education, Hiroshima University\n2023–2026: Lecturer, Research Center for Higher Education, Shinshu University\n2008–2023: University administrator, Kobe Gakuin University\n2024: Ph.D. in Education, Hiroshima University\n\nMy name is pronounced SHIN-jee Mah-tsoo-MEE-yah."
+  },
+  {
+    "objectID": "posts/m1-statistics/index.html",
+    "href": "posts/m1-statistics/index.html",
+    "title": "Is Going First a Disadvantage? Learning Statistics from the M-1 Grand Prix",
+    "section": "",
+    "text": "日本語で読む\nIn the final of the M-1 Grand Prix, it is often said that the first act is at a disadvantage.1 I tested this piece of conventional wisdom (?) using the scores of 90 acts across the nine finals from 2017 to 2025. To give away the conclusion: going first is not necessarily a disadvantage."
+  },
+  {
+    "objectID": "posts/m1-statistics/index.html#what-is-manzai",
+    "href": "posts/m1-statistics/index.html#what-is-manzai",
+    "title": "Is Going First a Disadvantage? Learning Statistics from the M-1 Grand Prix",
+    "section": "What is manzai?",
+    "text": "What is manzai?\nManzai (MANZAI) is a form of comic dialogue performed by a duo,2 in which the roles are split between the boke, who says something absurd, and the tsukkomi, who corrects it.3\nIf I were to compare manzai with Western comedy, it might be described as “stand-up comedy performed by a duo.” A close equivalent is the back-and-forth of a comedy double act such as Abbott and Costello’s “Who’s on First?”. The boke and the tsukkomi roughly correspond to what English calls the funny man and the straight man. Unlike stand-up comedy, however, in which one performer addresses the audience, in manzai the conversation between the two is itself what produces the laughs. The tsukkomi corrects the boke’s strange remarks on the spot, and sometimes gives their partner a light slap on the head.4 In this sense, the tsukkomi plays a more active role than the straight man. A single microphone (known as the “center mic”) stands in the middle of the stage, and the two stand side by side in front of it, competing on the strength of their talk alone, with hardly any props."
+  },
+  {
+    "objectID": "posts/m1-statistics/index.html#what-is-the-m-1-grand-prix",
+    "href": "posts/m1-statistics/index.html#what-is-the-m-1-grand-prix",
+    "title": "Is Going First a Disadvantage? Learning Statistics from the M-1 Grand Prix",
+    "section": "What is the M-1 Grand Prix?",
+    "text": "What is the M-1 Grand Prix?\nThe M-1 Grand Prix (hereafter simply “M-1”) has been the most closely watched manzai contest in twenty-first-century Japan.5 Manzai has its roots in comic performance grounded in the everyday lives of ordinary people. M-1 set out to revive manzai by adding various devices modeled on competitive sports, and as a result, it is said, “competitive manzai” became institutionalized as something that (people can feel) combines rationality with entertainment (Hanawa 2026). Any act formed within the past 15 years can enter, and 12,663 acts entered in 2026. The ten acts that make it through the preliminaries go on to the final, broadcast live in December, where each judge (there are currently nine) scores every act out of 100. The top three acts then perform a second routine, and the winner is decided by the judges’ votes. In the final, each act performs a routine of about four minutes.\nReaching the M-1 final is a major mark of status for Japanese comedians. The prize money is 10 million yen, or about 62,000 US dollars at the exchange rate in December 2026 (about 161 yen to the dollar). Because the pair usually split it, each of them can earn the average annual salary of a Japanese office worker, and a bit more, overnight. More important, though, is the sharp rise in television and other media appearances after a win, which apparently leads to income far exceeding the prize money.6"
+  },
+  {
+    "objectID": "posts/m1-statistics/index.html#a-natural-experiment-created-by-drawing-lots-for-the-running-order",
+    "href": "posts/m1-statistics/index.html#a-natural-experiment-created-by-drawing-lots-for-the-running-order",
+    "title": "Is Going First a Disadvantage? Learning Statistics from the M-1 Grand Prix",
+    "section": "A natural experiment created by drawing lots for the running order",
+    "text": "A natural experiment created by drawing lots for the running order\nUp to 2016, the running order of the acts that advanced from the semifinals was decided by drawing lots when the finalists were announced, but the revival act7 always went last. Since 2017, the running order of every act, including the revival act, has been decided during the broadcast by the emikuji (“laughter lots”), drawn by athletes and other sports figures8 who were in the news that year.\nFrom the standpoint of statistics, and causal inference in particular, this was an extremely important change. If the running order is decided by anything other than a lottery, it can become linked to the acts’ characteristics. Suppose, for example, that the revival act, having won its place on the day itself, has some hard-to-observe “momentum.” If that act always goes last, the score for the last slot mixes the effect of the running order with the effect of being the revival act (that is, of having that “momentum”). With a lottery, by contrast, as long as the lots are not rigged, the acts’ various characteristics, including hard-to-observe ones such as their talent agency, momentum and ability, are on average spread evenly across the slots (within the stratum of duos who reached the final). The difference in mean scores between slots can therefore be regarded as an unbiased estimate of the effect of the running order. This is the same idea as using a lottery in a clinical trial to decide who takes a drug and who does not, and it is called randomization. In any single draw, however, chance imbalances can still arise (I come back to this point later).\nEven under the system used up to 2016, I think the effect of the running order could be interpreted (though it would take some technical ingenuity), but it’s a pain to think about it is somewhat difficult. This post therefore covers 2017 onward, when every act’s slot has been drawn by lot on the day.\nA situation like this, in which reality happens to create conditions close to an experiment, is called a natural experiment, and some people are known to feel very happy when they find one.9"
+  },
+  {
+    "objectID": "posts/m1-statistics/index.html#comparing-the-first-acts-scores-with-the-other-duos",
+    "href": "posts/m1-statistics/index.html#comparing-the-first-acts-scores-with-the-other-duos",
+    "title": "Is Going First a Disadvantage? Learning Statistics from the M-1 Grand Prix",
+    "section": "Comparing the first act’s scores with the other duos’",
+    "text": "Comparing the first act’s scores with the other duos’\nBelow, I use the scores from the first round of the final. The running order of the final round is not drawn by lot: the top acts from the first round choose their slots in turn.10 Because the number of judges varies by year (seven or nine), I converted the scores to the mean per judge and compared each act with the other nine acts in the same year11 (Figure 1).\n\n\n\n\n\n\n\nFigure 1: Estimated score difference by running-order slot, with 95% confidence intervals (2017–2025). The vertical axis shows the difference between the duo in that slot and the other nine acts in the same year (per judge, averaged over the nine finals). Points are estimates, and vertical lines are 95% confidence intervals obtained with the lottery-based approach. The main focus is slot 1, the first act; the other slots are shown for reference.\n\n\n\nAs Figure 1 shows, the first act scored 1.19 points per judge lower than the other nine acts. However, the 95% confidence interval12 runs from −2.70 to +0.30 points and includes 0. Every value in this interval can be regarded as a size of difference that is not very incompatible with these data. In other words, judging from the data, it seems equally possible that there is no difference or that the first act is disadvantaged by 2 points or more. The difference may also have simply happened to appear in these nine finals."
+  },
+  {
+    "objectID": "posts/m1-statistics/index.html#is-this-just-a-chance-difference",
+    "href": "posts/m1-statistics/index.html#is-this-just-a-chance-difference",
+    "title": "Is Going First a Disadvantage? Learning Statistics from the M-1 Grand Prix",
+    "section": "Is this just a chance difference?",
+    "text": "Is this just a chance difference?\nIf the running order had nothing to do with the scores, it would not have mattered which of the ten acts went first. So I kept the actual scores as they were, redrew by lot one of the ten acts in each year, and averaged its difference from the other nine acts over the nine finals (this method is called a permutation test). When I repeated this simulation 10,000 times, the difference was 1.19 points or larger (in either direction, advantage or disadvantage) about 13% of the time (Figure 2). This proportion is called the p-value. The p-value can be seen as a measure of how compatible the model “the running order does not affect scores” is with the actual data. The smaller the value, the poorer the compatibility, and the stronger the reason to doubt the model.13 The figure of about 13% here does not indicate especially poor compatibility between this model and the data. That is, even if the running order had nothing to do with the scores, it would not be so unusual for the first act to score about 1.19 points lower on average over nine finals. To put it another way, it is about as surprising as tossing a fair coin and getting heads three times in a row.\nYou might think it odd to use the actual scores unchanged when simulating whether the running order affects scores. But this is a procedure akin to proof by contradiction: we check what would follow if we assumed that the running order has no effect on scores.14 If there is no effect, an act’s score stays the same whichever slot it performs in, so we can keep the actual scores as they are and simply redraw the lots.\n\n\n\n\n\n\n\nFigure 2: Distribution of the difference between the first act and the other nine acts when the lots are redrawn 10,000 times. Each value is obtained by choosing one of the ten acts in each year by lot and averaging its difference from the other nine acts over the nine finals. The blue areas (both tails) are the parts as far from 0 as the observed value (−1.19 points) or farther, and they make up 12.6% of the total.\n\n\n\nAssuming the running order has no effect, a common rule of thumb is to doubt that assumption if the result would occur less than 5% of the time (there is no real basis for this threshold; it is simply a convention). The simulation result does not reach this threshold. That is, at least in the data from these nine finals, we cannot say that the first act’s scores differ from those of the other duos, and therefore we cannot say that going first is a disadvantage."
+  },
+  {
+    "objectID": "posts/m1-statistics/index.html#related-studies",
+    "href": "posts/m1-statistics/index.html#related-studies",
+    "title": "Is Going First a Disadvantage? Learning Statistics from the M-1 Grand Prix",
+    "section": "Related studies",
+    "text": "Related studies\nThe effect of running order has also been examined in other contests. In music competitions, sports and talent-show programs, many studies report that performers who appear earlier receive lower ratings. In song contests, for example, judges rated later performers more highly at New Wave, a contest for young singers from the Russian-speaking world, and the Eurovision Song Contest showed the same tendency, though more weakly (Antipov and Pokryshevskaya 2017). In Japan too, studies of the All-Japan Band Competition (Matsuyama 2021)15 and the PTNA Piano Competition (Asakawa et al. 2026) have found that performing earlier leads to lower ratings (that is, performing later is an advantage). On the other hand, a study analyzing 15 years of data from Bakushō On Air Battle and On Bato Plus, former Japanese comedy contests (programs broadcast on NHK from 1999 to 2014, in which ten acts performed in an order decided by lot, 100 judges chosen from the public voted for the acts they found funny, and only the routines of the five acts with the most votes were broadcast), shows that under some conditions the first act actually has an advantage (Arai and Okazawa 2025). According to this study, judges tend to fall back on their habitual default rating early on, before the day’s standard has settled. Specifically, in this program, where five of the ten acts went through, the safe default rating amounted to casting a vote, which may have worked in favor of the first act (Arai and Okazawa 2025: 1–2, 9–10, 14–5). The effect of running order thus seems to depend on the contest’s system, that is, on the conditions under which the running order operates. For a review of earlier research on running order, see that paper. Incidentally, in the past nine M-1 finals, there also seems to be no association between running order and score (permutation test of rank correlation, p = 0.24).16\nSeen from this angle, M-1 turns out to have the following features. As in judged sports such as figure skating and gymnastics, each judge’s score for each act is made public on the spot and cannot be revised afterward. Moreover, who gave how many points to which act is broadcast with the judges’ names attached. The crux of these features is that the score given to the first act is broadcast live to the whole country as the benchmark for that day’s scoring. So judges might (intuitively) seem inclined to give modest scores early on, to leave room for the duos that come later. Yet in light of the analysis above, this does not necessarily seem to be the case."
+  },
+  {
+    "objectID": "posts/m1-statistics/index.html#summary",
+    "href": "posts/m1-statistics/index.html#summary",
+    "title": "Is Going First a Disadvantage? Learning Statistics from the M-1 Grand Prix",
+    "section": "Summary",
+    "text": "Summary\nThe data from the past nine finals do not show a difference between the scores of the first act and those of the other duos. However, the confidence interval is wide, and a small difference may have been missed. Analyzing more contests while accounting for differences in scoring methods, and also looking at how each judge’s scores move, would allow a closer look at the effect of running order."
+  },
+  {
+    "objectID": "posts/m1-statistics/index.html#about-the-data",
+    "href": "posts/m1-statistics/index.html#about-the-data",
+    "title": "Is Going First a Disadvantage? Learning Statistics from the M-1 Grand Prix",
+    "section": "About the data",
+    "text": "About the data\n\nThe data cover the 90 acts in the first round of the finals from 2017 to 2025. I checked that each act’s total score matches the sum of the judges’ scores.\nThe sources are the Japanese Wikipedia article on each contest for 2017–2024, and Owarai Natalie and the official M-1 Grand Prix website for 2025.\nThe permutation test is two-sided, with the running order permuted 10,000 times within each year (p = 0.126). The confidence interval was obtained by repeating the permutation test under assumed effect sizes (estimate −1.19 points; 95% confidence interval −2.70 to +0.30 points).\nThe data and R scripts used are available on GitHub."
+  },
+  {
+    "objectID": "posts/m1-statistics/index.html#references",
+    "href": "posts/m1-statistics/index.html#references",
+    "title": "Is Going First a Disadvantage? Learning Statistics from the M-1 Grand Prix",
+    "section": "References",
+    "text": "References\nAntipov, Evgeny A. and Elena B. Pokryshevskaya, 2017, “Order Effects in the Results of Song Contests: Evidence from the Eurovision and the New Wave,” Judgment and Decision Making, 12(4): 415–9. https://doi.org/10.1017/S1930297500006288\nArai, Real and Ryosuke Okazawa, 2025, “Is It Advantageous to Be First? Evidence from a TV Comedy Program,” Journal of Economic Behavior & Organization, 234: 107009. https://doi.org/10.1016/j.jebo.2025.107009\nAsakawa, Shinsuke, Makiko Nakamuro and Shintaro Yamaguchi, 2026, “Junjo wa Hyōka o Yugameru no ka: Daikibo Piano Konkūru no Kansatsu Dēta to Fīrudo Jikken kara no Ebidensu” [Does order distort evaluations? Evidence from observational data and a field experiment at a large-scale piano competition], RIETI Discussion Paper Series 26-J-010 (in Japanese). https://www.rieti.go.jp/jp/publications/dp/26j010.pdf\nHanawa, Yukie, 2026, “Shinsa Sarete Iru no wa Dare ka: ‘M-1’ no Kyōgika ga Motarashita Mono” [Who is being judged? What the turning of “M-1” into a competition has brought about], Owarai no Shakaishi [A social history of owarai], Tokyo: Hayakawa Shobō, 170–217 (in Japanese). https://www.hayakawa-online.co.jp/shop/g/g0000240064/\nHernán, Miguel A. and James M. Robins, [2020] 2026, Causal Inference: What If, Boca Raton: Chapman & Hall/CRC. https://miguelhernan.org/whatifbook\nMatsuyama, Hiroyuki, 2021, “Shinsa no Yugami: Zen-Nihon Suisōgaku Konkūru o Rei ni” [Distortions in judging: The case of the All-Japan Band Competition], Ōyō Keizaigaku Kenkyū [Studies in applied economics], 14: 45–68 (in Japanese). https://doi.org/10.60258/jaae.14.0_45\nRafi, Zad and Sander Greenland, 2020, “Semantic and Cognitive Tools to Aid Statistical Science: Replace Confidence and Significance by Compatibility and Surprise,” BMC Medical Research Methodology, 20: 244. https://doi.org/10.1186/s12874-020-01105-9\nSong, Jaehyun, “R for Political Science” (Lecture 10 materials: Reporting analysis results) (in Japanese), retrieved December 17, 2026, https://www.jaysong.net/r4ps/materials/macro/reporting.html.\nWasserstein, Ronald L. and Nicole A. Lazar, 2016, “The ASA Statement on p-Values: Context, Process, and Purpose,” The American Statistician, 70(2): 129–33. https://doi.org/10.1080/00031305.2016.1154108\n\nThis post is just for fun (a personal diversion), meant to introduce statistical ideas through a familiar topic. I am not a statistician (merely a user), let alone an expert on comedy or M-1, so there may be small mistakes not only in the data and analysis but also in my knowledge of the subject, including how the contest works. I’ll confess at this late stage that I haven’t actually watched the show for a long time, and I don’t plan to watch it this year either (I’ll be working, so I can’t). I hope you’ll bear with me on these points, and I’d be grateful if you let me know about anything you notice."
+  },
+  {
+    "objectID": "posts/m1-statistics/index.html#footnotes",
+    "href": "posts/m1-statistics/index.html#footnotes",
+    "title": "Is Going First a Disadvantage? Learning Statistics from the M-1 Grand Prix",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nJapanese comedians sometimes describe a night when the jokes don’t land by saying the audience is “heavy” or “hasn’t warmed up yet.” This is probably one reason why going first is said to be a disadvantage. On the other hand, saying such things can draw criticism along the lines of “don’t blame the audience for your failure to get laughs.” Comedians, it seems, are divided over how to take the audience’s reaction.↩︎\nStrictly speaking, M-1 is open to acts of “two or more people,” so trios and other groups can also enter (and a trio has in fact reached the final).↩︎\nIn recent manzai, however, the roles are often less clear-cut: the boke and the tsukkomi may switch partway through a routine, or both may keep playing the boke.↩︎\nThis is a traditional and representative move of the tsukkomi, but it seems to have become less common in recent years, mainly for reasons of risk management or compliance, since it can look violent.↩︎\nContests of this kind are known in Japanese comedy as shō rēsu (“prize races”), and M-1 is regarded as the most prestigious of them.↩︎\nIn fact, it is known that simply reaching the final, even without winning, can bring considerable status. If anything, whether an act makes the final is said to be the real turning point. For example, Kazuya Shimasa of the comedy duo New York, who are of my generation and first reached the final in 2019, looked back on their work before that as follows: “I think it’s still the case now, but it felt like nothing would happen unless you made a prize-race final. (…) We got on late-night comedy shows on Fuji TV (…) quite a bit, and they let us open shows at the theater and so on. But you just don’t break through, you know. You need one more thing. We’d never get called for prime-time TV, for instance. So I thought M-1 was the only way.” (from a YouTube video released on December 11, 2026). In that sense, the more worthwhile question may be not the ranking in the final but what determines whether an act gets over the semifinal threshold. However, the semifinal data are probably not public (they may exist, but I haven’t looked for them so far), so this post cannot deal with them.↩︎\nNine of the ten finalists are chosen on the basis of the semifinal results. The remaining act is the one that wins the revival round (haisha fukkatsu-sen), held on the day of the final among the acts eliminated in the semifinals. This act is called the revival act.↩︎\nIn the program, this role is called the “presenter.” Sports figures are chosen precisely because the draw is treated as an important factor that may decide the outcome. The idea is to entrust one’s fate to people who have lived under intense pressure. In Japan this attitude has traditionally been called kami-danomi (“relying on the gods”), or, after a Chinese proverb, “do everything humanly possible, then await the will of Heaven.” The 2026 presenters are Miho Takagi, Olympic gold medalist in women’s speed skating and recipient of the People’s Honor Award; Daiki Hashimoto, the ace of the men’s gymnastics team and gold medalist at the 2021 Tokyo Olympics; and Hajime Moriyasu, head coach of the Japan national soccer team.↩︎\nSocial scientists who want to do causal inference with observational data are always on the lookout for natural-experiment-like situations like this one.↩︎\nIn most years the acts perform in the order of third, second and first place in the first round, but in 2025 the first-placed duo chose to go second (Japanese Wikipedia, “M-1 Grand Prix”). Either way, because the running order of the final round depends on how the first routines were rated and on each act’s strategy in light of that, the effect of the running order cannot be separated from other effects.↩︎\nJudges score acts while comparing them with one another. In statistics this is called interference, among other names. Moreover, because these comparisons are embedded in a temporal sequence, the quality and scores of earlier acts are likely to affect how later acts are scored. The effect of the running order estimated in this post should therefore be read not as an absolute one (how many points an act loses by going first) but as a relative one (how it fares against the other acts in the same contest). Note also that statistical causal inference relies on several assumptions to estimate causal effects. Epidemiology (Hernán and Robins [2020] 2026, among others) often organizes them, on the premise of no interference, as three conditions: consistency (the treatment is well defined), exchangeability and positivity. Economics and related fields cover much the same ground with terms such as SUTVA (no interference together with a uniquely defined treatment), ignorability and overlap. Applied to M-1, exchangeability (ignorability) is satisfied by the emikuji, and positivity (overlap) is satisfied too, because every act can draw every slot. The treatment, the running-order slot, is also clearly defined, so consistency (the part of SUTVA about the treatment) poses no major problem. On the other hand, if one act draws slot 1, no other act can have it, and the judges score acts by comparing them, so the premise of no interference (the part of SUTVA about interference) does not hold.↩︎\nA 95% confidence interval is a range around the estimate from the data, widened to allow for random variation. It is called “95%” because, if intervals were constructed by repeating the same procedure, 95% of them would contain the true value. Note that it does not mean there is a 95% probability that the true value lies inside this particular interval. The inference here also does not assume a target population. The “chance” in this post comes not from how a sample was drawn but from the emikuji, and the “true value” is the effect of the running order for the 90 acts that appeared in the 2017–2025 finals. In this post, using the permutation-test approach described below, I obtained the interval as the range of values that still fit the data reasonably well (a two-sided p-value of 5% or more) when the first act’s scores are assumed to be shifted uniformly by that amount.↩︎\np-values are often used to judge whether a difference is “significant or not,” but the 5% cutoff is merely an arbitrary line, based on a convention about how rare a result must be before we start to doubt the assumption. Moreover, a p-value above 5% does not show that there is no effect (which is why this post limits itself to saying “we cannot say there is a difference”), and the p-value itself does not measure the size of an effect. Here I follow the approach of treating the p-value as a measure of compatibility between the model and the data (Wasserstein and Lazar 2016; Rafi and Greenland 2020).↩︎\nWhat the two have in common, it seems, is only the line of argument: deliberately assume the opposite of what you want to check, and see whether what follows from it contradicts reality. In proof by contradiction as taught in (Japanese) high school mathematics, if a contradiction follows from the assumption, the assumption is taken to be certainly false. In a test, by contrast, rare results do occasionally happen even when the assumption holds, so a rare result only lets us go as far as doubting the assumption. This way of thinking is sometimes called probabilistic proof by contradiction.↩︎\nI learned about this paper from Ryota Mugiyama on Twitter (now X).↩︎\nM-1 Grand Prix data have also been used as teaching material for regression analysis, with the relationship between running order and score as the example (the lecture materials “R for Political Science” by Jaehyun Song of Kansai University). Kansai University is a large private university in Osaka Prefecture, Japan. It reminds me once again that OWARAI (comedy) is one of the cultures deeply rooted in Osaka. I am not sure how much an exercise using such data would appeal to the students at Josai University in Saitama Prefecture, where I work. I learned about these materials from Akira Igarashi on Twitter (now X).↩︎"
+  },
+  {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
@@ -47,89 +285,5 @@
     "title": "Publications",
     "section": "Theses",
     "text": "Theses\n\nShinji Matsumiya. 2024. “An Analysis of Private University Reform and Policy in the 2010s: The Impact of Policy Guidance through Subsidies” (in Japanese). Ph.D. dissertation, Hiroshima University."
-  },
-  {
-    "objectID": "ja.html",
-    "href": "ja.html",
-    "title": "松宮 慎治",
-    "section": "",
-    "text": "専門は高等教育論．人口減少下の日本の私立大学（財政・経営・補助金・組織行動）や教育をめぐる不平等を，とくに統計的因果推論をもちいて研究しています．\n大阪教育大学教育学部教養学科卒業（2008年）．神戸学院大学で事務職員として15年勤務したのち，信州大学高等教育研究センター講師を経て現職．並行して，広島大学大学院教育学研究科博士課程後期修了（2024年）．博士（教育学）．広島大学高等教育研究開発センター客員研究員．専門社会調査士．"
-  },
-  {
-    "objectID": "ja.html#ブログ",
-    "href": "ja.html#ブログ",
-    "title": "松宮 慎治",
-    "section": "ブログ",
-    "text": "ブログ\n\n\n\n\n\n記事は準備中です。\n\nEnglish page"
-  },
-  {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
-    "section": "",
-    "text": "Short essays on statistics, causal inference, and higher education, written for a general audience. Each post is also available in Japanese.\n\n\n\n\n\n\n\n\nPosts are coming soon."
-  },
-  {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "Econometrics I/II (2026–present)\nEconomic Statistics I/II (2026–present)\nQuantitative Policy Evaluation (2026–present)\nQuantitative Analysis Using Spreadsheet Software (2026–present)\nSociology A/B (2026–present)\nFreshman Seminar A/B (2026–present)\nSophomore Seminar A/B (2026–present)\nSpecial Lecture IV (2026)"
-  },
-  {
-    "objectID": "teaching.html#josai-university",
-    "href": "teaching.html#josai-university",
-    "title": "Teaching",
-    "section": "",
-    "text": "Econometrics I/II (2026–present)\nEconomic Statistics I/II (2026–present)\nQuantitative Policy Evaluation (2026–present)\nQuantitative Analysis Using Spreadsheet Software (2026–present)\nSociology A/B (2026–present)\nFreshman Seminar A/B (2026–present)\nSophomore Seminar A/B (2026–present)\nSpecial Lecture IV (2026)"
-  },
-  {
-    "objectID": "teaching.html#shinshu-university",
-    "href": "teaching.html#shinshu-university",
-    "title": "Teaching",
-    "section": "Shinshu University",
-    "text": "Shinshu University\n\nIntroduction to Policy Science (2024–2026)\nThe University and Society (2024–2026)\nFind out more about Shinshu (co-taught; co-instructor) (2024–2026)\nSociology: The Relationship between Society and Individuals (2024–2025)\nAcademic Literacy (2024–2025)\nShinshu University Biography (co-taught; lead instructor) (2024–2025)\nFind out more about Shinshu (co-taught; co-instructor) (2023–2024)"
-  },
-  {
-    "objectID": "teaching.html#other",
-    "href": "teaching.html#other",
-    "title": "Teaching",
-    "section": "Other",
-    "text": "Other\n\nThe Period for Integrated Studies, Matsumoto Fukashi High School (2023–2025)\nSociology of Higher Education II (guest lecturer), Graduate School, the University of Tokyo (2022)"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Shinji Matsumiya",
-    "section": "",
-    "text": "I am a sociologist of education working at the intersection of higher education policy and quantitative causal inference. My research asks how Japan’s private-led higher education system responds to demographic decline, whether public subsidies and regulations achieve what they promise, and how these institutional changes shape educational inequality.\nBefore entering academia, I worked for fifteen years as an administrator at a private university, in student support and academic affairs. That experience shapes my questions about institutional finance, enrollment, and policy steering. I build original institution-level panel datasets and link them with social survey microdata, and I analyze them with methods for time-varying treatments and confounding: marginal structural models (IPTW/IPCW), g-methods, multilevel models, and age–period–cohort analysis."
-  },
-  {
-    "objectID": "index.html#research-interests",
-    "href": "index.html#research-interests",
-    "title": "Shinji Matsumiya",
-    "section": "Research interests",
-    "text": "Research interests\n\nPrivate higher education and contraction under demographic decline\nPublic subsidies, enrollment control, and institutional behavior\nEducational stratification and returns to college selectivity\nCausal inference with time-varying confounding"
-  },
-  {
-    "objectID": "index.html#selected-work",
-    "href": "index.html#selected-work",
-    "title": "Shinji Matsumiya",
-    "section": "Selected work",
-    "text": "Selected work\n\nAkiyoshi Yonezawa, Yizhou Fan, Ran Nakao, Masataka Murasawa, and Shinji Matsumiya. 2022. “Policy Debates and the Reality of the Research Productivity of National Universities in Japan.” In The Performance of Asian Higher Education: Understanding Productivity Across Institutions and Systems, edited by Gwilym Croucher, Chuanyi Wang, and Jiale Yang, 100–113. London: Routledge.\nShinji Matsumiya. 2026. “Exploring the Factors Determining Under-Enrollment in Private Universities: A Multi-Level Model of Region, University, and Time” (in Japanese). The Japanese Journal of Educational Research 93(1): 14–25.\nShinji Matsumiya, Ran Nakao, and Yizhou Fan. 2023. “Decentralization Trend Caused by the Policy of Tightening Private Universities’ Capacity Management: A Reexamination Using Time-Series Data on Enrollment Rates” (in Japanese). The Journal of Educational Sociology 112: 169–190.\n\nAll publications →"
-  },
-  {
-    "objectID": "index.html#current-projects",
-    "href": "index.html#current-projects",
-    "title": "Shinji Matsumiya",
-    "section": "Current projects",
-    "text": "Current projects\n\nAfter Universal Access: Contraction Without Exit in Japan’s Private Higher Education\nHuman Capital or Signaling? A comparative test of the college wage premium using survey data and university selectivity\nRethinking the causal relationship between under-enrollment and bankruptcy of private universities (JSPS KAKENHI 24K16629, PI, 2024–2027)"
-  },
-  {
-    "objectID": "index.html#background",
-    "href": "index.html#background",
-    "title": "Shinji Matsumiya",
-    "section": "Background",
-    "text": "Background\n\n2026–present: Assistant Professor, Faculty of Economics and Graduate School of Economics, Josai University\n2025–2027: Visiting Researcher, Research Institute for Higher Education, Hiroshima University\n2023–2026: Lecturer, Research Center for Higher Education, Shinshu University\n2008–2023: University administrator, Kobe Gakuin University\n2024: Ph.D. in Education, Hiroshima University\n\nMy name is pronounced SHIN-jee Mah-tsoo-MEE-yah."
   }
 ]

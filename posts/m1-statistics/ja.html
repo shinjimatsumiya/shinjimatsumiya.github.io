@@ -1,2 +1,789 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja"></html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="松宮 慎治">
+<meta name="description" content="M-1グランプリ決勝のトップバッターは点数が低いのか．2017〜2025年の9大会の点数で並べ替え検定をした．">
+
+<title>トップバッターは不利なのか？M-1グランプリで学ぶ統計学 – Shinji Matsumiya</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-32884a772226eacbd4a65cd814363477.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "一致なし",
+    "search-matching-documents-text": "一致した文書",
+    "search-copy-link-title": "検索へのリンクをコピー",
+    "search-hide-matches-text": "追加の検索結果を非表示",
+    "search-more-match-text": "追加の検索結果",
+    "search-more-matches-text": "追加の検索結果",
+    "search-clear-button-title": "消去",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "検索",
+    "search-label": "サーチ"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">メインコンテンツにスキップ</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="ウェブサイト">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Shinji Matsumiya</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="ナビゲーションを切り替える" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../blog.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../files/Matsumiya_CV.pdf"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../ja.html"> 
+<span class="menu-text">日本語</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="サーチ"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">トップバッターは不利なのか？M-1グランプリで学ぶ統計学</h1>
+</div>
+
+<div>
+  <div class="description">
+    M-1グランプリ決勝のトップバッターは点数が低いのか．2017〜2025年の9大会の点数で並べ替え検定をした．
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">作者</div>
+    <div class="quarto-title-meta-contents">
+             <p>松宮 慎治 </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">公開</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">2026年12月17日</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!--
+日本語版の本文（日本語版Docの2026-12-17時点の版から作成）。公開するときは draft: true の行を消し、date を公開日に直す（index.qmd も同じ）。
+Japanese text, from the Japanese doc as of 2026-12-17. To publish, delete the draft: true line and set date to the publication day (same for index.qmd).
+
+図は figures/ フォルダの日本語ラベル版（fig1_order_effect_ja.png, fig2_null_distribution_ja.png）を使う。
+lang: ja なので、Quarto が「図 1」「図 2」と自動で番号をつける。キャプションには番号を書いていない。
+Figures use the Japanese-labelled images in figures/. With lang: ja, Quarto numbers them "図 1", "図 2" automatically, so the captions carry no number.
+
+-->
+<p><a href="../../posts/m1-statistics/index.html">Read in English</a></p>
+<p>M-1グランプリの決勝では，しばしばトップバッターは不利だといわれる<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>．2017〜2025年の決勝9大会・90組の点数でこの俗説（？）を検証した．結論を先取りすれば，必ずしも不利とはいえない．</p>
+<section id="漫才とは" class="level2">
+<h2 class="anchored" data-anchor-id="漫才とは">漫才とは</h2>
+<p>漫才（<em>MANZAI</em>）は2人組の掛け合いの話芸で<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a>，おかしなことを言う「ボケ」と，それを正す「ツッコミ」に役割が分かれる<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a>．</p>
+<p>漫才を欧米のコメディにたとえるなら，〈2人組で演じるスタンダップ・コメディ〉とたとえられるかもしれない．近いものとして，アメリカのアボット＆コステロによる「<a href="https://youtu.be/sYOUFGfK4bU">Who’s on First?</a>」のような，コンビの掛け合いを想像してもらえるとわかりやすい．ボケとツッコミは，英語でいうFunny manとStraight manにおおむね対応する．ただし，1人で観客に語りかけるスタンダップ・コメディとは異なり，漫才では2人の会話自体が笑いを生む．ツッコミはボケの奇妙な発言をすかさず訂正し，ときには相手の頭を軽くはたく<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a>．その意味でツッコミは，Straight manに比べてより能動的な役割を果たしているといえる．舞台の中心には1本のマイク（「センターマイク」と呼ばれる）が立てられ，2人はその前に並んで立ったまま，小道具をほとんど使わずに話術だけで勝負する．</p>
+</section>
+<section id="m-1グランプリとは" class="level2">
+<h2 class="anchored" data-anchor-id="m-1グランプリとは">M-1グランプリとは</h2>
+<p>M-1グランプリ（以下，たんに「M-1」という．）は21世紀の日本でもっとも注目されてきた漫才のコンテスト<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a>である．漫才の源流は，庶民の生活に根ざした笑芸にあったが，M-1はスポーツ競技を模したさまざまなしかけを施すことで漫才の復権をねらった結果，合理性とエンターテインメント性を両立させる（と人びとが感じうる）「競技漫才」が制度化された（<a href="https://www.hayakawa-online.co.jp/shop/g/g0000240064/">塙 2026</a>）といわれている．結成15年以内なら誰でも出場でき，2026年は12,663組がエントリーした．予選を勝ち抜いた10組が12月に生放送される決勝に進み，審査員（現在は9人）が1人100点満点で採点する．上位3組は2本目のネタを披露し，審査員の投票で優勝が決まるシステムである．決勝では，1組あたり4分程度のネタが披露される．</p>
+<p>M-1の決勝に進むことは，日本のお笑い芸人にとって大きなステータスである．優勝賞金は1,000万円で，2026年12月時点のレート（1ドル＝約161円）では約6.2万ドルにあたる．多くの場合これを2人で山分けするため，日本の会社員の平均年収+αを一夜にして手に入れることができる．だがいっそう重要なのは，優勝後にテレビなどの各種メディアへの出演が一気に増えることのほうで，この結果として賞金をはるかに上回る収入につながるらしい<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a>．</p>
+</section>
+<section id="くじ引きによる出番順の決定システムがもたらす自然実験" class="level2">
+<h2 class="anchored" data-anchor-id="くじ引きによる出番順の決定システムがもたらす自然実験">くじ引きによる出番順の決定システムがもたらす自然実験</h2>
+<p>2016年までは，準決勝から勝ち上がった組の出番は決勝進出者の発表時にくじで決まっていたが，敗者復活組<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a>の出番は最後に固定されていた．2017年以降は，敗者復活組も含めたすべての組の出番が，放送中にその年話題となったゲストのアスリート関係者<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a>が引く「笑神籤（えみくじ）」で決まるようになった．</p>
+<p>これは統計学，とくに因果推論の観点からきわめて重要な変更であった．というのも，もし出番がくじ以外で決まる場合，出番と芸人の属性が結びつきうるからである．たとえば，敗者復活組は当日に勝ち上がったので，なんらかの観察困難な「勢い」的な何かがある組だと仮定する．このとき，その組がつねに最後に出るなら，最後の出番の点数には出番の効果と敗者復活組である（「勢い」的な何かをそなえている）ことの効果が混ざってしまう．ところが，くじ引きであれば，そのくじにインチキが仕込まれていないかぎり，所属事務所や勢い，実力といった観察が難しいものもふくめた芸人のさまざまな属性は，（決勝に進出したコンビという層内において）平均的にはどの出番にも偏りなく割り振られることになる．それゆえ，出番ごとの平均点の差は，出番の効果を偏りなく推定したものとみなすことができるようになるのである．これは医療における臨床試験で薬を飲む人と飲まない人をくじで分けるのと同じ考え方であり，<strong>ランダマイズ</strong>という．ただし，1回1回のくじでは偶然の偏りも生じうる（この点はのちに検討する）．</p>
+<p>2016年までのしくみでも，出番の効果を（技術的に工夫の余地はあるものの）解釈できないわけではないと思うが，<del>考えるのがめんどくさい</del>やや難しい．このためこの記事では，すべての組が当日のくじで出番を決める2017年以降を対象とした．</p>
+<p>このように，現実がたまたま実験に近い条件をつくっている状況を<strong>自然実験</strong>といい，もしみつけると，一部の人はとてもうれしいきもちになることが知られている<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a>．</p>
+</section>
+<section id="トップバッターとほかのコンビの点数比較" class="level2">
+<h2 class="anchored" data-anchor-id="トップバッターとほかのコンビの点数比較">トップバッターとほかのコンビの点数比較</h2>
+<p>以下では，決勝のうちファーストラウンドの点数を使う．最終決戦の出番はくじではなく，ファーストラウンドの上位の組から好きな順番を選んだためである<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a>．審査員の人数は年によって異なる（7人または9人）なので，1人あたりの平均点にそろえ，同じ年のほかの9組との差で比べた<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a>（<a href="#fig-slot-effects" class="quarto-xref">図&nbsp;1</a>）．</p>
+<!-- 図1（日本語ラベル版）/ Figure 1, Japanese labels -->
+<div id="fig-slot-effects" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-slot-effects-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/fig1_order_effect_ja.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-slot-effects-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+図&nbsp;1: 出番ごとの点数の差の推定値と95%信頼区間（2017〜2025年）．縦軸は，その出番のコンビと同じ年のほかの9組との差（審査員1人あたり，9大会の平均）である．点は推定値，縦線はくじの考え方で求めた95%信頼区間を表す．おもな検証対象はトップバッターである出番1で，ほかの出番は参考として示した．
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-slot-effects" class="quarto-xref">図&nbsp;1</a> のとおり，トップバッターの点数は，ほかの9組より審査員1人あたり1.19点低かった．ただし，95%信頼区間<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a>は−2.70〜+0.30点で，0をまたいでいる．この区間に入る値は，いずれも今回のデータとそれほど矛盾しない差の大きさだと考えられる．つまり，データからみると，差がない可能性とも，2点以上不利である可能性ともいえそうである．また，これは9大会でたまたま観測された差かもしれない．</p>
+</section>
+<section id="これはたまたま観測された差なのか" class="level2">
+<h2 class="anchored" data-anchor-id="これはたまたま観測された差なのか">これはたまたま観測された差なのか？</h2>
+<p>出番が点数とまったく関係ないなら，トップバッターになるのは10組のうち誰でもよかったことになる．そこで，実際の点数はそのままにして，各年の10組から1組をくじで選び直し，ほかの9組との差を9大会分平均する（この手法を<strong>並べ替え検定</strong>という）．これを1万回くり返すシミュレーションを行うと，差の大きさが観測値であった1.19点以上（有利不利のどちらでも）になったのは約13%だった（<a href="#fig-permutation" class="quarto-xref">図&nbsp;2</a>）．この割合を<strong><em>p</em>値</strong>という．<em>p</em>値は，「出番は点数に影響しない」というモデルと，実際のデータとの相性の良さをはかる尺度とみなせる．値が小さいほど相性が悪く，そのモデルを疑う理由が強くなる<a href="#fn13" class="footnote-ref" id="fnref13" role="doc-noteref"><sup>13</sup></a>．今回の約13%は，このモデルとデータの相性がとくに悪いとはいえない水準である．すなわち，出番が点数とまったく関係ないとしても，9大会のうちにトップバッターが平均1.19点ほど低くなることは，そう珍しくないということだ．別の言い方をするとこれは，公平なコインを投げて3回続けて表が出る程度の意外さにあたる．</p>
+<p>ところで，出番が点数に影響するかどうかをシミュレーションするときに，実際の点数をそのまま使うのはおかしいと感じるかもしれない．しかしこれは，出番は点数に影響しないと仮定したらどうなるかをたしかめる，いわば背理法のような手続きである<a href="#fn14" class="footnote-ref" id="fnref14" role="doc-noteref"><sup>14</sup></a>．影響がないなら，どの組が何番で出ても点数は変わらないので，実際の点数はそのままにして，くじだけを引き直せばよいと考えられるというわけだ．</p>
+<!-- 図2（日本語ラベル版）/ Figure 2, Japanese labels -->
+<div id="fig-permutation" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-permutation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/fig2_null_distribution_ja.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-permutation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+図&nbsp;2: くじを1万回引き直したときのトップバッターとほかの9組との差の分布．各年の10組から1組をくじで選び，ほかの9組との差を9大会分平均した値である．青は実際の観測値（−1.19点）と同じかそれ以上に0から離れた部分（両側）で，全体の12.6%にあたる．
+</figcaption>
+</figure>
+</div>
+<p>出番に効果がないと仮定したとき，5%未満でしか起こらない結果であれば，その仮定を疑うのが一般的な目安となる（この閾値に根拠はない．たんなる慣習である）．シミュレーションの結果はこの基準に届いていない．つまり，少なくともこの9大会分のデータでは，トップバッターとほかのコンビの点数に差があるとはいえず，したがってトップバッターが不利だとはいえない．</p>
+</section>
+<section id="関連する研究" class="level2">
+<h2 class="anchored" data-anchor-id="関連する研究">関連する研究</h2>
+<p>出番順の影響は，ほかのコンテストでも検証されてきた．音楽コンクールやスポーツ，オーディション番組などでは，出番が早いほど評価が低いという結果が多く報告されている．たとえば歌のコンテストでは，ロシア語圏の若手歌手のコンテスト（New Wave）であとの出番ほど審査員の評価が高く，ユーロビジョンでも弱いながら同じ傾向がみられた（<a href="https://doi.org/10.1017/S1930297500006288">Antipov and Pokryshevskaya 2017</a>）．日本でも全日本吹奏楽コンクール（<a href="https://doi.org/10.60258/jaae.14.0_45">松山 2021</a>）<a href="#fn15" class="footnote-ref" id="fnref15" role="doc-noteref"><sup>15</sup></a>やピティナ・ピアノコンペティション（<a href="https://www.rieti.go.jp/jp/publications/dp/26j010.pdf">浅川ほか 2026</a>）で，出番が早いほど評価が低い（後ろであるほど有利）という結果が示されている．いっぽう，かつての日本のお笑いコンテスト「爆笑オンエアバトル」「オンバトプラス」（NHKで1999〜2014年に放送されていた番組．くじで決めた順に10組がネタを披露し，一般から選ばれた100人の審査員がおもしろいと思った組に投票して，得票の多い上位5組のネタだけが放送された）の15年分のデータを分析した研究では，条件によってはむしろトップバッターが有利になることが示されている（<a href="https://doi.org/10.1016/j.jebo.2025.107009">Arai and Okazawa 2025</a>）．これによれば，審査員はその日の基準が定まらない序盤ほど，ふだん選びがちな評価をつけやすいという．具体的には，10組中5組が勝ち残るこの番組では，無難な評価がすなわち投票する行為にあたるため，結果として1番手に有利に働いたのではないかと解釈されている（Arai and Okazawa 2025: 1–2, 9–10, 14-5）．このようにひとくちに出番順といっても，その効果は，どういう条件のもとで出番順が運用されているかという，コンテストのシステムに依存するといえそうだ．出番順にかんする先行研究の整理については同論文を参照してほしい．ちなみにM-1の過去9大会では，出番順と点数のあいだにも関連があるとはいえなさそうである（順位相関の並べ替え検定，<em>p</em> = 0.24）<a href="#fn16" class="footnote-ref" id="fnref16" role="doc-noteref"><sup>16</sup></a>．</p>
+<p>そういう視点であらためて考えると，M-1には次のような特徴があることに気づく．フィギュアスケートや体操などの採点競技と同じく，審査員の点数は1組ごとにその場で公開され，あとから修正できない．そのうえ，誰がどの組に何点をつけたかが名前つきで放送される．この特徴の肝は，トップバッターにつけた点数が，その日の採点の基準として国中に生放送されてしまうことにある．ゆえに審査員は，あとに出てくるコンビのために点数の余地を残そうとして，序盤ほど控えめな点をつけたくなる気が（直観的には）するのだが，以上の検証をふまえると，必ずしもそうはなっていないようである．</p>
+</section>
+<section id="まとめ" class="level2">
+<h2 class="anchored" data-anchor-id="まとめ">まとめ</h2>
+<p>過去9大会のデータからは，トップバッターとほかのコンビの点数に差があるとはいえない．ただし，信頼区間は広く，小さな差があっても見逃している可能性もある．採点方法の差異を統制したうえで分析対象の大会数を増やしたり，審査員ごとの採点の動きをあわせてみたりすれば，出番順の影響をより仔細に検討できるだろう．</p>
+</section>
+<section id="データについて" class="level2">
+<h2 class="anchored" data-anchor-id="データについて">データについて</h2>
+<ul>
+<li>対象は2017〜2025年の決勝ファーストラウンド90組である．各組の合計点が審査員の点数の和と一致することを確認した．</li>
+<li>出典は，2017〜2024年が日本語版Wikipediaの各大会の記事，2025年が<a href="https://natalie.mu/owarai/award/m-1gp/2025">お笑いナタリー</a>と<a href="https://www.m-1gp.com/archive/2025/">M-1グランプリ公式サイト</a>である．</li>
+<li>並べ替え検定は，各年の中で出番を1万回並べ替えた両側検定である（<em>p</em> = 0.126）．信頼区間は，効果の大きさを仮定して並べ替え検定を繰り返す方法で求めた（推定値−1.19点，95%信頼区間−2.70〜+0.30点）．</li>
+<li>もちいたデータとRのスクリプトは<a href="https://github.com/shinjimatsumiya/m1-order-effect">GitHub</a>で公開している．</li>
+</ul>
+</section>
+<section id="文献" class="level2">
+<h2 class="anchored" data-anchor-id="文献">文献</h2>
+<p>Antipov, Evgeny A. and Elena B. Pokryshevskaya, 2017, “Order Effects in the Results of Song Contests: Evidence from the Eurovision and the New Wave,” <em>Judgment and Decision Making</em>, 12(4): 415–9. <a href="https://doi.org/10.1017/S1930297500006288" class="uri">https://doi.org/10.1017/S1930297500006288</a></p>
+<p>Arai, Real and Ryosuke Okazawa, 2025, “Is It Advantageous to Be First? Evidence from a TV Comedy Program,” <em>Journal of Economic Behavior &amp; Organization</em>, 234: 107009. <a href="https://doi.org/10.1016/j.jebo.2025.107009" class="uri">https://doi.org/10.1016/j.jebo.2025.107009</a></p>
+<p>浅川慎介・中室牧子・山口慎太郎，2026，「順序は評価を歪めるのか――大規模ピアノコンクールの観察データとフィールド実験からのエビデンス」RIETI Discussion Paper Series 26-J-010．<a href="https://www.rieti.go.jp/jp/publications/dp/26j010.pdf" class="uri">https://www.rieti.go.jp/jp/publications/dp/26j010.pdf</a></p>
+<p>塙幸枝，2026，「審査されているのは誰か――『M-1』の競技化がもたらしたもの」『お笑いの社会史』早川書房，170–217．<a href="https://www.hayakawa-online.co.jp/shop/g/g0000240064/" class="uri">https://www.hayakawa-online.co.jp/shop/g/g0000240064/</a></p>
+<p>Hernán, Miguel A. and James M. Robins, [2020] 2026, <em>Causal Inference: What If</em>, Boca Raton: Chapman &amp; Hall/CRC. <a href="https://miguelhernan.org/whatifbook" class="uri">https://miguelhernan.org/whatifbook</a></p>
+<p>松山博幸，2021，「審査のゆがみ――全日本吹奏楽コンクールを例に」『応用経済学研究』14: 45–68．<a href="https://doi.org/10.60258/jaae.14.0_45" class="uri">https://doi.org/10.60258/jaae.14.0_45</a></p>
+<p>Rafi, Zad and Sander Greenland, 2020, “Semantic and Cognitive Tools to Aid Statistical Science: Replace Confidence and Significance by Compatibility and Surprise,” <em>BMC Medical Research Methodology</em>, 20: 244. <a href="https://doi.org/10.1186/s12874-020-01105-9" class="uri">https://doi.org/10.1186/s12874-020-01105-9</a></p>
+<p>宋財泫，「R for Political Science（第10回講義資料 分析結果の報告）」，（2026年12月17日取得，<a href="https://www.jaysong.net/r4ps/materials/macro/reporting.html" class="uri">https://www.jaysong.net/r4ps/materials/macro/reporting.html</a>）．</p>
+<p>Wasserstein, Ronald L. and Nicole A. Lazar, 2016, “The ASA Statement on <em>p</em>-Values: Context, Process, and Purpose,” <em>The American Statistician</em>, 70(2): 129–33. <a href="https://doi.org/10.1080/00031305.2016.1154108" class="uri">https://doi.org/10.1080/00031305.2016.1154108</a></p>
+<hr>
+<p>この記事は，統計学の考え方を身近な題材で紹介するための，あくまで遊び（個人的な息抜き）である．筆者は統計学の専門家ではなく（1ユーザにすぎない），ましてやお笑いやM-1の専門家でもないので，データや分析はもちろん，大会のしくみをはじめとする各種ドメイン知識に細かい間違いがあるかもしれない．ここにきて告白するが，そもそも番組自体を長いあいだみておらず，今年もみる予定はない（仕事があるためみられない）．そのあたりは大目に見ていただきつつ，気づいた点があれば教えてもらえるとありがたい．</p>
+
+
+</section>
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">脚注</h2>
+
+<ol>
+<li id="fn1"><p>日本のお笑い芸人のあいだでは，ウケが悪い日を「客が重い」「客席が温まっていない」などと表現することがある．トップバッターが不利だといわれる理由のひとつもこれであろう．いっぽうでそのような発言をしてしまうと「ウケなかったのを客のせいにするな」という批判を受けることもある．このように，客席の反応をどう受け止めるかは芸人のあいだでも意見が分かれるようである．<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>厳密にいえばM-1の出場資格は「2人以上」なので，3人組（トリオ）などでも出場できる（実際にトリオが決勝に進出したこともある）．<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>ただし近年の漫才では，ネタの途中でボケとツッコミが入れ替わったり，2人ともボケ続けたりするなど，役割がはっきり分かれていないかたちも少なくない．<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>ツッコミによる伝統的かつ代表的な行為だが，暴力的にみえるという，おもにリスク管理ないしコンプライアンスの面から，近年ではあまり行われなくなったと思われる．<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>この種のコンテストは日本のお笑いでは「賞レース」などとよばれ，M-1はその最高峰とみなされている．<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>実は優勝しなくても，決勝に進むだけで十分なステータスになることもわかっている．それどころかむしろ，決勝に残れるかどうかが大きな分かれ道だとすらいわれている．たとえば，2019年に決勝に初めて進出した，わたしと同世代のお笑いコンビであるニューヨークの嶋佐和也は，決勝進出前の仕事を次のように振り返っている．「今もそうだと思うけど，賞レース決勝に行かないことにはっていう感じだったね．（中略）深夜のフジテレビのネタ番組（中略）結構ちょいちょい出させてもらったりした，劇場のトップやらせてもらったりとか．でもやっぱり抜けないんだよね．やっぱもう一個．それこそゴールデン帯のテレビとかには絶対呼ばれないんだよね．だからもうM-1しかないなと思ってた．」（<a href="https://youtu.be/nYUBjUeAFSU">2026年12月11日公開のYouTube動画</a>より）．その意味では，検証する意義があるのは決勝での順位よりも，準決勝のラインを閾値とし，そこを越えられるかどうかが何によって決まるかを検討することかもしれない．ただし準決勝のデータはおそらく公開されていない（あるかもしれないが今のところ探していない）ため，この記事ではあつかえない．<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>決勝の10組のうち9組は準決勝の結果で選ばれる．残る1組は，決勝当日に準決勝で敗退した組どうしで行われる敗者復活戦を勝ち上がった組であり，これを敗者復活組という．<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>この役割は番組内で「プレゼンター」と呼ばれる．アスリート関係者が選ばれる理由は，このくじがまさに勝敗を左右するかもしれない重要な要素としてあつかわれているからにほかならない．強いプレッシャーの中で生きてきた人びとに命運を託すというわけだ．日本ではこうした行動様式を伝統的に「神頼み」，あるいは中国の故事成語にならって「人事を尽くして天命を待つ」などと表現する．なお，2026年のプレゼンターは，スピードスケート女子の五輪金メダリストで国民栄誉賞を受賞した高木美帆，体操男子のエースで2021年東京五輪金メダリストの橋本大輝，サッカー日本代表監督の森保一である．<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p>観察データで因果推論をやりたい社会科学系の研究者は，こうした自然実験的な状況がどこかで生じていないか，常に探している．<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn10"><p>多くの年は，ファーストラウンドの3位，2位，1位の順にネタを披露しているが，2025年には1位のコンビが2番手を選んだ（<a href="https://ja.wikipedia.org/wiki/M-1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA">日本語版Wikipedia「M-1グランプリ」</a>）．いずれにせよ，最終決戦の出番は1本目の評価と，それにもとづく各組の戦略によって決まるため，出番の影響とそれ以外の影響を区別できない．<a href="#fnref10" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn11"><p>審査員は組どうしを比べながら採点する．統計学ではこれを干渉などとよぶ．かつその比べ方は時間的な前後関係に埋め込まれてしまうため，前の組の出来や点数が後の組の採点に影響する可能性が高い．このため，この記事で推定した出番の効果は，トップバッターになると点数が何点下がるかという絶対的なものではなく，同じ大会のほかの組と比べてどうかという相対的なものであることに留意されたい．なお，統計的因果推論では，因果効果を推定するためにいくつかの仮定を置く．疫学（<a href="https://miguelhernan.org/whatifbook">Hernán and Robins [2020] 2026</a>など）では，干渉がないことを前提としたうえで，一致性（処置の中身がはっきり定まっていること）・交換可能性・正値性の3つとして整理することが多い．経済学などでは，SUTVA（干渉がないことと，処置の中身が一意に定まっていることをあわせたもの），無視可能性，overlapといった用語でほぼ同じ内容を整理する．M-1にあてはめると，交換可能性（無視可能性）は笑神籤によって満たされ，正値性（overlap）もどの組もどの出番を引きうるので満たされる．出番という処置の中身もはっきりしているので，一致性（SUTVAのうち処置の中身にかんする部分）にも大きな問題はない．いっぽうで，ある組が1番を引けばほかの組は1番になれず，審査員も組どうしを比べて採点するため，干渉がないという前提（SUTVAのうち干渉にかんする部分）は満たされない．<a href="#fnref11" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn12"><p>95%信頼区間は，データから求めた推定値に，偶然によるぶれを考慮して幅をもたせた範囲のことである．同じ手順をくり返して区間をつくると，そのうち95%の区間が本当の値を含むという意味で「95%」とよぶ．今回の区間に本当の値が95%の確率で入っている，という意味ではない点に注意してほしい．なお，ここでの推論は目標母集団を想定したものではない．この記事での「偶然」はサンプルのとり方ではなく笑神籤によるもので，「本当の値」も2017〜2025年の決勝に出た90組についての出番の効果である．この記事では，後述する並べ替え検定の考え方を使い，トップバッターの点数が一律にその大きさだけずれていると仮定してもデータとの相性が悪くない（両側の<em>p</em>値が5%以上となる）値の範囲として求めた．<a href="#fnref12" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn13"><p><em>p</em>値は「有意差あり／なし」の判定に使われることが多いが，その境目の5%は，どのくらい珍しければ疑うことにするかという慣習にもとづく，いわば勝手な線引きにすぎない．また，<em>p</em>値が5%を上回ったからといって効果がないことが示されたわけではなく（この記事で「差があるとはいえない」という言い方にとどめているのはこのためである），<em>p</em>値自体も効果の大きさを表さない．ここでは，<em>p</em>値をモデルとデータの相性の尺度としてあつかう考え方にならった（<a href="https://doi.org/10.1080/00031305.2016.1154108">Wasserstein and Lazar 2016</a>; <a href="https://doi.org/10.1186/s12874-020-01105-9">Rafi and Greenland 2020</a>）．<a href="#fnref13" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn14"><p>似ているのは，たしかめたいことと逆のことをあえて仮定し，そこから導かれる結果が現実と食い違うかを見るという，あくまで議論の進め方だけだといえそうである．（日本の）高校数学で学習する背理法では，仮定から矛盾が導かれれば仮定は確実に誤りだと考える．これに対して検定では，仮定のもとでも珍しい結果はたまに起こるので，珍しい結果が出ても仮定を疑うことまでしかできない．こうした考え方を確率的背理法とよぶこともある．<a href="#fnref14" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn15"><p>この論文は，Twitter（現X）で麦山亮太さんに教えてもらった．<a href="#fnref15" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn16"><p>M-1グランプリのデータは，出番順と点数の関係を例にした回帰分析の教材にも使われている（Jaehyun Songさん（関西大学）の講義資料「<a href="https://www.jaysong.net/r4ps/materials/macro/reporting.html">R for Political Science</a>」）．関西大学は日本の大阪府にある大規模私立大学である．<em>OWARAI</em>が大阪に深く根付く文化のひとつであることをあらためて実感する．筆者の勤務先である埼玉県の城西大学でこのようなデータを使って演習を行ったとして，どの程度学生への訴求力があるのか自信がない．なおこの資料は，Twitter（現X）で五十嵐彰さんに教えてもらった．<a href="#fnref16" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "コピーしました");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "コピーしました");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/shinjimatsumiya\.github\.io");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"スクロール可能なコード","output":"スクロール可能な出力"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© Shinji Matsumiya · Last updated 2026-11</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
